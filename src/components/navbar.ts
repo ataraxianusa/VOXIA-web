@@ -46,9 +46,13 @@ export function initNavbar(activeRoute: NavRoute): void {
     <header class="sticky top-0 z-50 border-b border-[#022A1F]/10 bg-white/95 backdrop-blur-md">
       <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
         <a href="${SITE_INFO.links.home}" class="flex items-center gap-2.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00704A] rounded-lg">
-          <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-[#022A1F] text-lg font-extrabold text-[#3DC58E] shadow-sm">
-            V
-          </span>
+          <img
+            src="/images/voxia-logo.jpeg"
+            alt="Logo VOXIA"
+            width="40"
+            height="40"
+            class="h-10 w-10 rounded-lg object-cover shadow-xs"
+          />
           <span class="text-xl font-extrabold tracking-tight text-[#022A1F]">VOXIA</span>
         </a>
 

@@ -11,10 +11,14 @@ export function initFooter(): void {
       <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <div class="grid grid-cols-1 gap-10 md:grid-cols-12">
           <div class="md:col-span-5">
-            <a href="${SITE_INFO.links.home}" class="inline-flex items-center gap-2.5">
-              <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-[#3DC58E] text-lg font-extrabold text-[#022A1F]">
-                V
-              </span>
+            <a href="${SITE_INFO.links.home}" class="inline-flex items-center gap-3">
+              <img
+                src="/images/voxia-logo.jpeg"
+                alt="Logo VOXIA"
+                width="44"
+                height="44"
+                class="h-11 w-11 rounded-lg border border-white/15 object-cover shadow-xs"
+              />
               <span class="text-xl font-extrabold tracking-tight text-white">VOXIA</span>
             </a>
             <p class="mt-4 max-w-md text-sm leading-relaxed text-white/80">
